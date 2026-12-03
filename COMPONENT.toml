@@ -3,7 +3,7 @@ name = "site"
 id = "sigmaos-site"
 kind = "component"
 license = "GPL-3.0-or-later"
-inspiration = "omacom/site"
+inspiration = "AaryanSinghChauhan09/site"
 
 [component.metadata]
 category = "sigmaos"
