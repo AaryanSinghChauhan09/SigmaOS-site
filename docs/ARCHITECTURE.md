@@ -2,4 +2,4 @@
 
 Layers: API → core logic → OS/service integration. Principles: modularity,
 low coupling, high cohesion, information hiding, fail-fast, secure defaults.
-Inspired by omacom/site structure.
+SigmaOS-native component

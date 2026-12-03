@@ -1,6 +1,6 @@
 # SigmaOS-site
 
-SigmaOS component inspired by the corresponding SigmaOS repository.
+SigmaOS component SigmaOS-native component
 See `docs/ARCHITECTURE.md` in the main SigmaOS repository.
 
 ## Structure
