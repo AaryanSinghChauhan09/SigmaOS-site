@@ -1,6 +1,6 @@
 ---
 name: sigmaos-site-maintenance
-description: Maintain SigmaOS-site (sigmaos): Maintain SigmaOS-site implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-site (sigmaos): Maintain SigmaOS-site implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-site Maintenance & Parity Skill
