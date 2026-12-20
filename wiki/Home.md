@@ -1,6 +1,6 @@
 # SigmaOS-site
 
-SigmaOS -site component.
+CLI for sigmaos-site.
 
 ## Overview
 
