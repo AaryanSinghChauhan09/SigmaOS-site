@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-site
-- **Description:** (no description)
+- **Description:** CLI for sigmaos-site
 - **Implementation:** Rust crate — 2 source file(s), ~492 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
+- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
