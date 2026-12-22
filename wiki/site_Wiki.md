@@ -6,7 +6,7 @@ CLI for sigmaos-site
 
 SigmaOS-site is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-site`
 
 **Depends on:** (none)
 
