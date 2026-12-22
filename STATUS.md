@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** CLI for sigmaos-site
+- **Description:** Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `site` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

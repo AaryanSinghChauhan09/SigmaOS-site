@@ -1,6 +1,6 @@
 [component]
 name = "site"
-description = "CLI for sigmaos-site"
+description = "Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page"
 id = "sigmaos-site"
 kind = "component"
 license = "GPL-3.0-or-later"

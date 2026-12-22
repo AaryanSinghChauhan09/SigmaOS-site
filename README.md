@@ -1,6 +1,6 @@
 # SigmaOS-site
 
-- **Description:** CLI for sigmaos-site
+- **Description:** Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~492 non-empty LOC

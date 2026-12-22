@@ -3,7 +3,7 @@ name = "sigmaos-site"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "CLI for sigmaos-site"
+description = "Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }

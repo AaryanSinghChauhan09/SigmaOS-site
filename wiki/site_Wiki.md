@@ -1,10 +1,10 @@
 # SigmaOS-site Component Wiki
 
-CLI for sigmaos-site
+Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page
 
 ## Overview
 
-SigmaOS-site is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-site`
 
