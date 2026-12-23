@@ -2,9 +2,9 @@
 
 - **Description:** Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~492 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-site`
 
 ## Quick start
