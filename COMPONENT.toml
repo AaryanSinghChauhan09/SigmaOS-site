@@ -1,5 +1,5 @@
 [component]
-name = "site"
+name = "SigmaOS-site"
 description = "Static site builder — builds a static site from a content directory: markdown-ish pages with template substitution, verbatim asset copying, and an index page"
 id = "sigmaos-site"
 kind = "component"
